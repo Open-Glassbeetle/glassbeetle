@@ -34,7 +34,7 @@
     "class-validator": "^0.15.1",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
-    "tar": "^7.5.24"
+    "tar": "^8.1.2"
   },
   "devDependencies": {
     "@nestjs/cli": "^12.0.15",
